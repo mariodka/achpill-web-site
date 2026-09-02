@@ -137,6 +137,13 @@
   /* ENGAGEMENT */
   .eng-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:44px}
 
+  /* HOOK (risk-free first step) */
+  .hook{background:#fbf6ee;border:1px solid var(--gold-soft);border-left:4px solid var(--gold);border-radius:8px;padding:18px 22px;margin-top:26px;max-width:64ch}
+  section.mist .hook{background:#fff}
+  .hook .hk{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--gold);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+  .hook p{font-size:1.02rem;color:var(--ink);margin:0}
+  .scope{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:.92rem;color:var(--slate);margin-top:16px;max-width:64ch}
+
   /* CONTACT */
   .contact{background:linear-gradient(160deg,var(--navy) 0%,#0a2036 100%);color:var(--white);padding:88px 0}
   .contact h2{color:#fff}
@@ -144,12 +151,14 @@
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:44px;align-items:start}
   .field{margin-bottom:18px}
   .field label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:block;font-size:.8rem;letter-spacing:.04em;color:#aebccb;margin-bottom:7px}
-  .field input,.field textarea{
+  .field input,.field textarea,.field select{
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
     width:100%;padding:12px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);
     border-radius:5px;color:#fff;font-size:.95rem
   }
-  .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold-soft);background:rgba(255,255,255,.1)}
+  .field select{appearance:none;-webkit-appearance:none;cursor:pointer}
+  .field select option{color:#0a1420}
+  .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--gold-soft);background:rgba(255,255,255,.1)}
   .field textarea{min-height:120px;resize:vertical}
   .direct{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
   .direct .row{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12)}
@@ -191,10 +200,10 @@
     <a href="#top" class="brand">Achpill <span>Consulting Group</span></a>
     <nav class="nav-links">
       <a class="nl" href="#about" data-en="Firm" data-es="Firma">Firm</a>
-      <a class="nl" href="#services" data-en="Services" data-es="Servicios">Services</a>
-      <a class="nl" href="#approach" data-en="Approach" data-es="Enfoque">Approach</a>
-      <a class="nl" href="#edge" data-en="Advantage" data-es="Ventaja">Advantage</a>
-      <a class="nl" href="#leadership" data-en="Leadership" data-es="Dirección">Leadership</a>
+      <a class="nl" href="#importers" data-en="Importers" data-es="Importadores">Importers</a>
+      <a class="nl" href="#producers" data-en="Producers" data-es="Productores">Producers</a>
+      <a class="nl" href="#approach" data-en="How it works" data-es="Cómo trabajamos">How it works</a>
+      <a class="nl" href="#edge" data-en="Why us" data-es="Por qué nosotros">Why us</a>
       <a class="nl" href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
       <div class="lang" role="group" aria-label="Language">
         <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
@@ -208,15 +217,15 @@
 <section class="hero" id="top">
   <div class="wrap">
     <div class="eyebrow" data-en="International Trade &amp; Sourcing" data-es="Comercio Exterior y Sourcing">International Trade &amp; Sourcing</div>
-    <h1 data-en="The bridge between Paraguayan business and the rest of the world."
-        data-es="El puente entre las empresas paraguayas y el resto del mundo.">
-        The bridge between Paraguayan business and the rest of the world.</h1>
-    <p class="lead" data-en="We help Paraguayan importers get better prices by negotiating directly with suppliers abroad — and help Paraguayan producers place their products in international markets."
-       data-es="Ayudamos a importadores paraguayos a conseguir mejores precios negociando directamente con proveedores del exterior — y ayudamos a productores paraguayos a colocar sus productos en mercados internacionales.">
-       We help Paraguayan importers get better prices by negotiating directly with suppliers abroad — and help Paraguayan producers place their products in international markets.</p>
+    <h1 data-en="Buy better abroad. Sell further beyond the border."
+        data-es="Comprá mejor afuera. Vendé más allá de la frontera.">
+        Buy better abroad. Sell further beyond the border.</h1>
+    <p class="lead" data-en="We help Paraguayan companies pay less for what they import — by negotiating directly with suppliers — and reach new markets for what they produce. Local footing on this side, direct relationships on the other."
+       data-es="Ayudamos a empresas paraguayas a pagar menos por lo que importan —negociando directo con los proveedores— y a llegar a nuevos mercados con lo que producen. Pie local de este lado, relaciones directas del otro.">
+       We help Paraguayan companies pay less for what they import — by negotiating directly with suppliers — and reach new markets for what they produce. Local footing on this side, direct relationships on the other.</p>
     <div class="cta-row">
-      <a href="#contact" class="btn btn-primary" data-en="Start a conversation" data-es="Iniciemos una conversación">Start a conversation</a>
-      <a href="#services" class="btn btn-ghost" data-en="What we do" data-es="Qué hacemos">What we do</a>
+      <a href="#importers" class="btn btn-primary" data-en="I'm an importer →" data-es="Soy importador →">I'm an importer →</a>
+      <a href="#producers" class="btn btn-ghost" data-en="I'm a producer →" data-es="Soy productor →">I'm a producer →</a>
     </div>
   </div>
 </section>
@@ -230,12 +239,12 @@
         <div class="lbl" data-en="Years in finance, banking &amp; international business" data-es="Años en finanzas, banca y negocios internacionales">Years in finance, banking &amp; international business</div>
       </div>
       <div class="stat">
-        <div class="num" data-en="Global" data-es="Global">Global</div>
-        <div class="lbl" data-en="Suppliers and markets across the world" data-es="Proveedores y mercados en todo el mundo">Suppliers and markets across the world</div>
+        <div class="num" data-en="5 languages" data-es="5 idiomas">5 languages</div>
+        <div class="lbl" data-en="Negotiating on the counterpart's home turf" data-es="Negociando en la cancha de la contraparte">Negotiating on the counterpart's home turf</div>
       </div>
       <div class="stat">
-        <div class="num" data-en="Direct" data-es="Directo">Direct</div>
-        <div class="lbl" data-en="Negotiated at the source — fewer intermediaries, better terms" data-es="Negociado en la fuente — menos intermediarios, mejores condiciones">Negotiated at the source — fewer intermediaries, better terms</div>
+        <div class="num" data-en="2 sides" data-es="2 lados">2 sides</div>
+        <div class="lbl" data-en="Local execution in Paraguay, direct reach abroad" data-es="Ejecución local en Paraguay, alcance directo afuera">Local execution in Paraguay, direct reach abroad</div>
       </div>
     </div>
   </div>
@@ -256,32 +265,40 @@
   </div>
 </section>
 
-<!-- SERVICES -->
-<section class="block mist" id="services">
+<!-- IMPORTERS -->
+<section class="block mist" id="importers">
   <div class="wrap">
-    <div class="sec-eyebrow" data-en="What We Do" data-es="Qué Hacemos">What We Do</div>
-    <h2 data-en="Two ways we make the border work in your favor."
-        data-es="Dos formas de hacer que la frontera juegue a tu favor.">Two ways we make the border work in your favor.</h2>
-    <p class="sec-lead" data-en="We focus on two things and do them well — with room to help on other international-business needs as they come up."
-       data-es="Nos concentramos en dos cosas y las hacemos bien — con espacio para ayudar en otras necesidades de negocio internacional cuando surjan.">
-       We focus on two things and do them well — with room to help on other international-business needs as they come up.</p>
-    <div class="eng-grid">
-      <div class="card">
-        <div class="k" data-en="For importers" data-es="Para importadores">For importers</div>
-        <h3 data-en="Better prices, negotiated directly" data-es="Mejores precios, negociados directo">Better prices, negotiated directly</h3>
-        <p data-en="Most importers buy through layers of intermediaries and pay for each one. We go straight to manufacturers and suppliers abroad, negotiate on your behalf in their language, and consolidate volume where it helps — so you land better prices and terms than you can reach on your own." data-es="La mayoría de los importadores compran a través de capas de intermediarios y pagan por cada una. Nosotros vamos directo a fabricantes y proveedores del exterior, negociamos por vos en su idioma y consolidamos volumen donde conviene — para que consigas mejores precios y condiciones que los que lográs solo.">Most importers buy through layers of intermediaries and pay for each one. We go straight to manufacturers and suppliers abroad, negotiate on your behalf in their language, and consolidate volume where it helps — so you land better prices and terms than you can reach on your own.</p>
-      </div>
-      <div class="card">
-        <div class="k" data-en="For producers" data-es="Para productores">For producers</div>
-        <h3 data-en="Your products, new markets abroad" data-es="Tus productos, nuevos mercados afuera">Your products, new markets abroad</h3>
-        <p data-en="If you make something in Paraguay and want to sell it beyond the border, we find the buyers and distributors, make the introductions, and run the cross-border negotiation — turning &quot;we could export&quot; into orders that actually ship." data-es="Si producís algo en Paraguay y querés venderlo más allá de la frontera, encontramos los compradores y distribuidores, hacemos las presentaciones y llevamos la negociación cross-border — para convertir el &quot;podríamos exportar&quot; en pedidos que realmente salen.">If you make something in Paraguay and want to sell it beyond the border, we find the buyers and distributors, make the introductions, and run the cross-border negotiation — turning &quot;we could export&quot; into orders that actually ship.</p>
-      </div>
+    <div class="sec-eyebrow" data-en="For importers" data-es="Para importadores">For importers</div>
+    <h2 data-en="Stop paying for the middle of the chain."
+        data-es="Dejá de pagar por el medio de la cadena.">Stop paying for the middle of the chain.</h2>
+    <p class="body" data-en="Most importers buy through layers of resellers, and every layer adds cost you never see. We go straight to the manufacturer, negotiate on your behalf in their language, and consolidate volume where it helps — so your price drops. We're not another link in the chain: we don't resell to you and we don't mark up your goods. What you pay your suppliers stays confidential."
+       data-es="La mayoría de los importadores compran a través de capas de revendedores, y cada capa suma un costo que no ves. Nosotros vamos directo a la fábrica, negociamos por vos en su idioma y consolidamos volumen donde conviene — para que tu precio baje. No somos un eslabón más de la cadena: no te revendemos ni marcamos sobreprecio sobre tu mercadería. A quién le comprás hoy queda entre nosotros.">
+       Most importers buy through layers of resellers, and every layer adds cost you never see. We go straight to the manufacturer, negotiate on your behalf in their language, and consolidate volume where it helps — so your price drops. We're not another link in the chain: we don't resell to you and we don't mark up your goods. What you pay your suppliers stays confidential.</p>
+    <div class="hook">
+      <div class="hk" data-en="Risk-free first step" data-es="Primer paso sin riesgo">Risk-free first step</div>
+      <p data-en="Send us your most-imported items and what you pay today. The first price assessment is free — and we only get paid on deals that actually close." data-es="Mandanos tus productos más importados y qué pagás hoy. La primera evaluación de precios es sin costo — y solo cobramos por operaciones que realmente se cierran.">Send us your most-imported items and what you pay today. The first price assessment is free — and we only get paid on deals that actually close.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCERS -->
+<section class="block" id="producers">
+  <div class="wrap">
+    <div class="sec-eyebrow" data-en="For producers" data-es="Para productores">For producers</div>
+    <h2 data-en="Real buyers abroad — not just contacts."
+        data-es="Compradores reales afuera — no solo contactos.">Real buyers abroad — not just contacts.</h2>
+    <p class="body" data-en="If you make something in Paraguay that could sell abroad, the hard part isn't the product — it's finding real buyers, negotiating across a border, and getting paid safely. We identify the right markets, open the doors, and run the negotiation; and through our partner Paraguayan law firm, we put the contract and payment terms on solid ground so you can sell abroad with confidence."
+       data-es="Si producís algo en Paraguay que podría venderse afuera, lo difícil no es el producto: es encontrar compradores reales, negociar cruzando la frontera y cobrar con seguridad. Identificamos los mercados correctos, abrimos las puertas y llevamos la negociación; y a través de nuestro estudio jurídico paraguayo aliado dejamos el contrato y las condiciones de cobro sobre piso firme, para que vendas afuera con tranquilidad.">
+       If you make something in Paraguay that could sell abroad, the hard part isn't the product — it's finding real buyers, negotiating across a border, and getting paid safely. We identify the right markets, open the doors, and run the negotiation; and through our partner Paraguayan law firm, we put the contract and payment terms on solid ground so you can sell abroad with confidence.</p>
+    <div class="hook">
+      <div class="hk" data-en="Aligned to your result" data-es="Alineado a tu resultado">Aligned to your result</div>
+      <p data-en="We work purely on success: we only get paid when a deal actually closes. Tell us what you make and we'll tell you where it could sell." data-es="Trabajamos puramente por éxito: solo cobramos cuando una operación realmente se cierra. Contanos qué producís y te decimos dónde podría venderse.">We work purely on success: we only get paid when a deal actually closes. Tell us what you make and we'll tell you where it could sell.</p>
     </div>
   </div>
 </section>
 
 <!-- APPROACH -->
-<section class="block" id="approach">
+<section class="block mist" id="approach">
   <div class="wrap">
     <div class="sec-eyebrow" data-en="Our Approach" data-es="Nuestro Enfoque">Our Approach</div>
     <h2 data-en="From your goal to a signed deal." data-es="De tu objetivo a un acuerdo firmado.">From your goal to a signed deal.</h2>
@@ -294,31 +311,31 @@
         <p data-en="We map exactly what you import and at what price — or what you produce and where it could sell." data-es="Mapeamos exactamente qué importás y a qué precio — o qué producís y dónde podría venderse.">We map exactly what you import and at what price — or what you produce and where it could sell.</p>
       </div></li>
       <li><span class="n">02</span><div>
-        <h4 data-en="Reach the right counterpart" data-es="Llegar a la contraparte correcta">Reach the right counterpart</h4>
-        <p data-en="We identify suppliers or buyers abroad directly, going past the intermediaries that inflate prices or block access." data-es="Identificamos proveedores o compradores en el exterior de forma directa, salteando los intermediarios que inflan precios o bloquean el acceso.">We identify suppliers or buyers abroad directly, going past the intermediaries that inflate prices or block access.</p>
+        <h4 data-en="Reach the source directly" data-es="Ir directo a la fuente">Reach the source directly</h4>
+        <p data-en="We find the supplier or buyer abroad ourselves — past the intermediaries that inflate the price or block access." data-es="Encontramos nosotros al proveedor o comprador en el exterior — salteando los intermediarios que inflan el precio o bloquean el acceso.">We find the supplier or buyer abroad ourselves — past the intermediaries that inflate the price or block access.</p>
       </div></li>
       <li><span class="n">03</span><div>
         <h4 data-en="Negotiate the terms" data-es="Negociar las condiciones">Negotiate the terms</h4>
         <p data-en="We negotiate price, volume, and conditions on your behalf — in the counterpart's own language and business culture." data-es="Negociamos precio, volumen y condiciones por vos — en el idioma y la cultura de negocios de la contraparte.">We negotiate price, volume, and conditions on your behalf — in the counterpart's own language and business culture.</p>
       </div></li>
       <li><span class="n">04</span><div>
-        <h4 data-en="Execute &amp; follow through" data-es="Ejecutar y acompañar">Execute &amp; follow through</h4>
-        <p data-en="Contracts, terms, and coordination are handled properly — with an allied Paraguayan law firm for the legal side — so the deal actually closes and ships." data-es="Contratos, condiciones y coordinación se manejan bien — con un estudio jurídico paraguayo aliado para la parte legal — para que el negocio realmente se cierre y salga.">Contracts, terms, and coordination are handled properly — with an allied Paraguayan law firm for the legal side — so the deal actually closes and ships.</p>
+        <h4 data-en="Close it safely" data-es="Cerrar con seguridad">Close it safely</h4>
+        <p data-en="Contract, terms, and payment secured through our partner Paraguayan law firm — so a good number on paper becomes a deal you can trust." data-es="Contrato, condiciones y cobro asegurados a través de nuestro estudio jurídico paraguayo aliado — para que un buen número en papel se convierta en un negocio en el que confiás.">Contract, terms, and payment secured through our partner Paraguayan law firm — so a good number on paper becomes a deal you can trust.</p>
       </div></li>
     </ol>
   </div>
 </section>
 
-<!-- EDGE -->
-<section class="block mist" id="edge">
+<!-- WHY US -->
+<section class="block" id="edge">
   <div class="wrap">
-    <div class="sec-eyebrow" data-en="The Advantage" data-es="La Ventaja">The Advantage</div>
+    <div class="sec-eyebrow" data-en="Why us" data-es="Por qué nosotros">Why us</div>
     <h2 data-en="Why going through us beats going alone." data-es="Por qué hacerlo con nosotros supera hacerlo solo.">Why going through us beats going alone.</h2>
     <div class="grid3">
       <div class="card">
-        <div class="k" data-en="Direct access" data-es="Acceso directo">Direct access</div>
-        <h3 data-en="Straight to the source" data-es="Directo a la fuente">Straight to the source</h3>
-        <p data-en="We deal with manufacturers, suppliers, and buyers directly — in English, Spanish, and three more languages — instead of through the chain of resellers that quietly adds cost at every step." data-es="Tratamos con fabricantes, proveedores y compradores de forma directa — en inglés, español y tres idiomas más — en vez de a través de la cadena de revendedores que suma costo silenciosamente en cada paso.">We deal with manufacturers, suppliers, and buyers directly — in English, Spanish, and three more languages — instead of through the chain of resellers that quietly adds cost at every step.</p>
+        <div class="k" data-en="Direct, not resold" data-es="Directo, no revendido">Direct, not resold</div>
+        <h3 data-en="We deal with the source" data-es="Tratamos con la fuente">We deal with the source</h3>
+        <p data-en="We negotiate with manufacturers and buyers directly — in five languages — instead of the chain of resellers that quietly marks up every step. We never resell to you or take a margin on your goods." data-es="Negociamos con fabricantes y compradores directo — en cinco idiomas — en vez de la cadena de revendedores que marca sobreprecio en cada paso. Nunca te revendemos ni tomamos margen sobre tu mercadería.">We negotiate with manufacturers and buyers directly — in five languages — instead of the chain of resellers that quietly marks up every step. We never resell to you or take a margin on your goods.</p>
       </div>
       <div class="card">
         <div class="k" data-en="Both sides" data-es="Los dos lados">Both sides</div>
@@ -326,38 +343,9 @@
         <p data-en="Based in Paraguay, with two decades of international banking and business experience across Europe and the Americas — we understand your business here and the counterpart's over there." data-es="Con base en Paraguay y dos décadas de experiencia en banca y negocios internacionales en Europa y las Américas — entendemos tu negocio acá y el de la contraparte allá.">Based in Paraguay, with two decades of international banking and business experience across Europe and the Americas — we understand your business here and the counterpart's over there.</p>
       </div>
       <div class="card">
-        <div class="k" data-en="Execution" data-es="Ejecución">Execution</div>
-        <h3 data-en="Terms and paperwork handled" data-es="Condiciones y papeles resueltos">Terms and paperwork handled</h3>
-        <p data-en="An allied Paraguayan law firm handles contracts and the legal side, so a good price on paper becomes a deal that is actually safe to sign." data-es="Un estudio jurídico paraguayo aliado maneja los contratos y la parte legal, para que un buen precio en papel se convierta en un acuerdo que realmente es seguro firmar.">An allied Paraguayan law firm handles contracts and the legal side, so a good price on paper becomes a deal that is actually safe to sign.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHO WE HELP -->
-<section class="block" id="who">
-  <div class="wrap">
-    <div class="sec-eyebrow" data-en="Who We Help" data-es="A Quién Ayudamos">Who We Help</div>
-    <h2 data-en="Built for Paraguayan businesses that buy or sell across the border."
-        data-es="Pensado para empresas paraguayas que compran o venden más allá de la frontera.">Built for Paraguayan businesses that buy or sell across the border.</h2>
-    <p class="sec-lead" data-en="If part of your business depends on the price you pay abroad or the markets you can reach, we can help."
-       data-es="Si una parte de tu negocio depende del precio que pagás afuera o de los mercados a los que podés llegar, podemos ayudar.">
-       If part of your business depends on the price you pay abroad or the markets you can reach, we can help.</p>
-    <div class="grid3">
-      <div class="card">
-        <div class="k" data-en="Importers" data-es="Importadores">Importers</div>
-        <h3 data-en="Companies that buy abroad" data-es="Empresas que compran afuera">Companies that buy abroad</h3>
-        <p data-en="Distributors, retailers, and manufacturers who import goods, inputs, or equipment and want to stop overpaying through intermediaries." data-es="Distribuidores, comercios y fabricantes que importan mercadería, insumos o equipos y quieren dejar de pagar de más a través de intermediarios.">Distributors, retailers, and manufacturers who import goods, inputs, or equipment and want to stop overpaying through intermediaries.</p>
-      </div>
-      <div class="card">
-        <div class="k" data-en="Producers" data-es="Productores">Producers</div>
-        <h3 data-en="Companies with something to sell" data-es="Empresas con algo para vender">Companies with something to sell</h3>
-        <p data-en="Producers and manufacturers with a product that could sell abroad but who lack the contacts or the process to make export happen." data-es="Productores y fabricantes con un producto que podría venderse afuera pero que no tienen los contactos ni el proceso para que la exportación ocurra.">Producers and manufacturers with a product that could sell abroad but who lack the contacts or the process to make export happen.</p>
-      </div>
-      <div class="card">
-        <div class="k" data-en="And beyond" data-es="Y más allá">And beyond</div>
-        <h3 data-en="Other international needs" data-es="Otras necesidades internacionales">Other international needs</h3>
-        <p data-en="Sourcing a hard-to-find supplier, opening a new market, or structuring a cross-border deal — if it crosses the border, start the conversation." data-es="Conseguir un proveedor difícil de encontrar, abrir un mercado nuevo o estructurar un negocio cross-border — si cruza la frontera, empecemos a hablar.">Sourcing a hard-to-find supplier, opening a new market, or structuring a cross-border deal — if it crosses the border, start the conversation.</p>
+        <div class="k" data-en="Aligned to you" data-es="Alineados a vos">Aligned to you</div>
+        <h3 data-en="We only win when you do" data-es="Ganamos solo si vos ganás">We only win when you do</h3>
+        <p data-en="We're paid on results — only when a deal actually closes. And a partner Paraguayan law firm secures the contract and payment terms, so a good price on paper becomes a deal that's genuinely safe to sign." data-es="Cobramos por resultado — solo cuando una operación realmente se cierra. Y un estudio jurídico paraguayo aliado asegura el contrato y las condiciones de cobro, para que un buen precio en papel se convierta en un acuerdo realmente seguro de firmar.">We're paid on results — only when a deal actually closes. And a partner Paraguayan law firm secures the contract and payment terms, so a good price on paper becomes a deal that's genuinely safe to sign.</p>
       </div>
     </div>
   </div>
@@ -389,8 +377,8 @@
         </li>
         <li>
           <div class="ck" data-en="Financing" data-es="Financiamiento">Financing</div>
-          <div class="cv" data-en="Specialist in <b>financing and deal structures</b> — architecting the terms that turn complex, multi-party transactions into done deals."
-              data-es="Especialista en <b>financiamiento y estructuras de negocio</b> — arquitectura de las condiciones que convierten transacciones complejas y de múltiples partes en operaciones cerradas.">Specialist in <b>financing and deal structures</b> — architecting the terms that turn complex, multi-party transactions into done deals.</div>
+          <div class="cv" data-en="Two decades <b>structuring financing and complex, multi-party deals</b> — the discipline behind a well-negotiated transaction."
+              data-es="Dos décadas <b>estructurando financiamiento y negocios complejos de múltiples partes</b> — la disciplina detrás de una transacción bien negociada.">Two decades <b>structuring financing and complex, multi-party deals</b> — the discipline behind a well-negotiated transaction.</div>
         </li>
         <li>
           <div class="ck" data-en="International" data-es="Internacional">International</div>
@@ -408,29 +396,6 @@
               data-es="Español e inglés (C2), más alemán, italiano y portugués de trabajo — el rango práctico para negociar a ambos lados de una frontera.">Spanish and English (C2), plus working German, Italian, and Portuguese — the practical range to negotiate on both sides of a border.</div>
         </li>
       </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ENGAGEMENT -->
-<section class="block" id="engagement">
-  <div class="wrap">
-    <div class="sec-eyebrow" data-en="How We Engage" data-es="Cómo Trabajamos">How We Engage</div>
-    <h2 data-en="Flexible mandates, aligned to your result." data-es="Mandatos flexibles, alineados a tu resultado.">Flexible mandates, aligned to your result.</h2>
-    <p class="sec-lead" data-en="We work per project or on an ongoing basis, and structure our fees around the value we actually deliver — the savings we win you, or the deals we help you close."
-       data-es="Trabajamos por proyecto o de forma continua, y estructuramos nuestros honorarios en torno al valor que realmente entregamos — el ahorro que te conseguimos o los negocios que te ayudamos a cerrar.">
-       We work per project or on an ongoing basis, and structure our fees around the value we actually deliver — the savings we win you, or the deals we help you close.</p>
-    <div class="eng-grid">
-      <div class="card">
-        <div class="k" data-en="Sourcing &amp; procurement" data-es="Sourcing y compras">Sourcing &amp; procurement</div>
-        <h3 data-en="Better prices for importers" data-es="Mejores precios para importadores">Better prices for importers</h3>
-        <p data-en="We take on a defined sourcing mandate — a product line, a supplier search, or your ongoing imports — with fees tied to the savings and terms we secure. When you don't win, neither do we." data-es="Tomamos un mandato de sourcing definido — una línea de productos, la búsqueda de un proveedor o tus importaciones recurrentes — con honorarios atados al ahorro y las condiciones que conseguimos. Si vos no ganás, nosotros tampoco.">We take on a defined sourcing mandate — a product line, a supplier search, or your ongoing imports — with fees tied to the savings and terms we secure. When you don't win, neither do we.</p>
-      </div>
-      <div class="card">
-        <div class="k" data-en="Export &amp; market access" data-es="Exportación y acceso a mercados">Export &amp; market access</div>
-        <h3 data-en="New markets for producers" data-es="Nuevos mercados para productores">New markets for producers</h3>
-        <p data-en="For producers, we open export markets on a project or success-based structure — finding buyers, running the negotiation, and earning primarily when your product actually ships." data-es="Para productores, abrimos mercados de exportación con una estructura por proyecto o por éxito — encontrando compradores, llevando la negociación y ganando principalmente cuando tu producto realmente sale.">For producers, we open export markets on a project or success-based structure — finding buyers, running the negotiation, and earning primarily when your product actually ships.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -458,6 +423,18 @@
         <div class="field">
           <label data-en="Company (optional)" data-es="Empresa (opcional)">Company (optional)</label>
           <input type="text" name="company">
+        </div>
+        <div class="field">
+          <label data-en="I am a…" data-es="Soy…">I am a…</label>
+          <select name="profile">
+            <option value="Importer" data-en="Importer" data-es="Importador">Importer</option>
+            <option value="Producer" data-en="Producer" data-es="Productor">Producer</option>
+            <option value="Other" data-en="Other" data-es="Otro">Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label data-en="Product or category" data-es="Producto o rubro">Product or category</label>
+          <input type="text" name="product">
         </div>
         <div class="field">
           <label data-en="How can we help?" data-es="¿En qué podemos ayudar?">How can we help?</label>
